@@ -8,8 +8,7 @@ https://aibolem.github.io/mpds-ml-labs/webassets/design.html
 
 ![image](https://github.com/user-attachments/assets/6019f901-ec75-4445-83fc-d3d14278fbd9)
 
-![image](https://github.com/user-attachments/assets/5048fcbe-aa13-4a51-8e11-0e9fcebe529d)
-
+![image](https://github.com/user-attachments/assets/a0cc5943-b25d-4c7d-9380-818719f4faef)
 
 https://aibolem.github.io/mpds-ml-labs/webassets/design.html
 
