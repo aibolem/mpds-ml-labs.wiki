@@ -6,6 +6,12 @@
 
 https://aibolem.github.io/mpds-ml-labs/webassets/design.html
 
+
+![image](https://github.com/user-attachments/assets/5048fcbe-aa13-4a51-8e11-0e9fcebe529d)
+
+
+https://aibolem.github.io/mpds-ml-labs/webassets/design.html
+
 ![image](https://github.com/user-attachments/assets/257744ab-40a0-473c-8b21-6e364f31afad)
 
 https://aibolem.github.io/mpds-ml-labs/webassets/props.html
