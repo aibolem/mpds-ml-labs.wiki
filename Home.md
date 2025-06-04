@@ -19,6 +19,12 @@ https://aibolem.github.io/mpds-ml-labs/webassets/design.html
 
 https://aibolem.github.io/mpds-ml-labs/webassets/props.html
 
+more props.html: https://barionleg.github.io/dbRAIllE_Y_AW/props2.html 
+
+https://aibolem.github.io/ckopeeck/working_mapapk/props.html   
+
+https://github.com/barionleg/speakns/blob/main/node_modules/terser/tools/props.html
+
 ![image](https://github.com/user-attachments/assets/80670deb-7b3b-4f60-a50e-7586e4b4b875)
 
 ![image](https://github.com/user-attachments/assets/807156da-a536-42a2-b32e-8f52f9d0ad24)
