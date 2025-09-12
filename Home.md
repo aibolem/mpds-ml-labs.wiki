@@ -1,5 +1,23 @@
-[Welcome to the mpds-ml-labs wiki!
-](https://github.com/aibolem/mpds-ml-labs/wiki/)
+[Welcome to the mpds-ml-labs wiki!](https://github.com/aibolem/mpds-ml-labs/wiki/)
+
+<img width="383" height="346" alt="image" src="https://github.com/user-attachments/assets/bc17443f-ef8f-4939-af91-3c2f1d7b8a15" />
+
+https://aibolem.github.io/mpds-ml-labs/webassets/player.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c2943937-7b0f-4deb-afcb-10c8b9dfa246" />
+
+https://aibolem.github.io/mpds-ml-labs/webassets/design.html
+
+![image](https://github.com/user-attachments/assets/6019f901-ec75-4445-83fc-d3d14278fbd9)
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d13708be-b1b0-4f0d-9cdd-5db92418eaac" />
+
+https://aibolem.github.io/mpds-ml-labs/webassets/props.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/be2dcef2-8fef-4afd-a1ae-9339a87aaab2" />
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/33606a7a-347d-4624-9b1e-e8aa058de6f8" />
+
 
 https://mpds.io/#start
 
@@ -10,11 +28,7 @@ https://mpds.io/#start
 
 Это доказательство концепции того, как относительно простая статистическая модель, обученная на большом наборе данных MPDS, предсказывает физические свойства на основе единственной кристаллической структуры (POSCAR или CIF).
 
-https://aibolem.github.io/mpds-ml-labs/webassets/design.html
 
-![image](https://github.com/user-attachments/assets/6019f901-ec75-4445-83fc-d3d14278fbd9)
-
-![image](https://github.com/user-attachments/assets/a0cc5943-b25d-4c7d-9380-818719f4faef)
 
 https://aibolem.github.io/mpds-ml-labs/webassets/design.html
 
