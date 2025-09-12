@@ -5,6 +5,9 @@ https://mpds.io/#start
 
 ![image](https://github.com/user-attachments/assets/463f6151-1a7f-4910-8426-4919104ede9a)
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/eb61fa62-17c5-459f-a4f3-3f5d081e3c3d" />
+
+
 Это доказательство концепции того, как относительно простая статистическая модель, обученная на большом наборе данных MPDS, предсказывает физические свойства на основе единственной кристаллической структуры (POSCAR или CIF).
 
 https://aibolem.github.io/mpds-ml-labs/webassets/design.html
