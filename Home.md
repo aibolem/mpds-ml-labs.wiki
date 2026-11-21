@@ -19,10 +19,6 @@ ___
 https://aibolem.github.io/mpds-ml-labs/webassets/player.html
 
 
-<img width="349" height="140" alt="image" src="https://github.com/user-attachments/assets/2042c5dd-1d64-4ff4-aeab-a9a0e5cec3db" />
-
-
-
 <img width="383" height="346" alt="image" src="https://github.com/user-attachments/assets/bc17443f-ef8f-4939-af91-3c2f1d7b8a15" />
 
 
