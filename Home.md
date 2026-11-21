@@ -12,7 +12,7 @@ https://mpds.io/developer/
 
 https://docs.ase-lib.org/
 
-<img width="949" height="440" alt="image" src="https://github.com/user-attachments/assets/2042c5dd-1d64-4ff4-aeab-a9a0e5cec3db" />
+<img width="349" height="140" alt="image" src="https://github.com/user-attachments/assets/2042c5dd-1d64-4ff4-aeab-a9a0e5cec3db" />
 
 
 
