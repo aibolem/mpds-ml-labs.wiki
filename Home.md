@@ -14,6 +14,10 @@ https://aibolem.github.io/mpds-ml-labs/webassets/design.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d13708be-b1b0-4f0d-9cdd-5db92418eaac" />
 
+# to see button, change zoom in browser (untill fix)
+
+<img width="869" height="453" alt="image" src="https://github.com/user-attachments/assets/d25236b6-a240-4d47-8bec-8e2767a27ad8" />
+
 
 https://aibolem.github.io/tutorial/
 
