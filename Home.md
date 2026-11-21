@@ -12,13 +12,19 @@ https://mpds.io/developer/
 
 https://docs.ase-lib.org/
 
+<img width="341" height="134" alt="image" src="https://github.com/user-attachments/assets/0b4ac6ff-db60-4f13-97d2-9e212092a7f3" />
+
+___
+
+https://aibolem.github.io/mpds-ml-labs/webassets/player.html
+
+
 <img width="349" height="140" alt="image" src="https://github.com/user-attachments/assets/2042c5dd-1d64-4ff4-aeab-a9a0e5cec3db" />
 
 
 
 <img width="383" height="346" alt="image" src="https://github.com/user-attachments/assets/bc17443f-ef8f-4939-af91-3c2f1d7b8a15" />
 
-https://aibolem.github.io/mpds-ml-labs/webassets/player.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c2943937-7b0f-4deb-afcb-10c8b9dfa246" />
 
